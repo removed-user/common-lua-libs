@@ -1,6 +1,8 @@
 # Testing Suite
 ### laura
-https `https://github.com/dknight/laura.git`githubithub.com:dknight/laura.git
+https: `https://github.com/dknight/laura.git`
+git: `git@github.com:dknight/laura.git`
+
 Bustedusted
 https://github.com/lunarmodules/busted.git
 
