@@ -27,7 +27,7 @@ https: `git@github.com:peposso/lua-tinyyaml.git`
 
 #### Lua C-Json
 
-> [C] Fast JSON encoding/parsing module for Lua
+> [C] Fast JSON encoding/parsing module
 
 git: `git@github.com:mpx/lua-cjson.git`
 
@@ -38,7 +38,7 @@ https: `https://github.com/mpx/lua-cjson.git`
 
 #### Lyaml
 
-> [C] LibYAML bindings for Lua
+> [C] LibYAML bindings
 
 git: `git@github.com:gvvaughan/lyaml.git`
 
