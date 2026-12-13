@@ -10,6 +10,14 @@ git: `git@github.com:actboy168/json.lua.git`
 
 https: `https://github.com/actboy168/json.lua`
 
+#### lunajson
+
+> A strict and fast JSON parser/decoder/encoder written in pure Lua
+
+git: `git@github.com:grafi-tt/lunajson.git`
+
+https: `https://github.com/grafi-tt/lunajson.git`
+
 ### Yaml
 
 #### lua-tinyyaml
