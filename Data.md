@@ -8,6 +8,14 @@ git: `git@github.com:actboy168/json.lua.git`
 
 https: `https://github.com/actboy168/json.lua`
 
+### Lua C-Json
+
+> [C] Fast JSON encoding/parsing module for Lua
+
+git: `git@github.com:mpx/lua-cjson.git`
+
+https: `https://github.com/mpx/lua-cjson.git`
+
 
 ## Yaml
 
@@ -21,7 +29,7 @@ https: `git@github.com:peposso/lua-tinyyaml.git`
 
 ### Lyaml
 
-> LibYAML "C" bindings for Lua
+> [C] LibYAML bindings for Lua
 
 git: `git@github.com:gvvaughan/lyaml.git`
 
