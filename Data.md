@@ -9,6 +9,16 @@ git: `git@github.com:actboy168/json.lua.git`
 https: `https://github.com/actboy168/json.lua`
 
 
+## Yaml
+
+### lua-tinyyaml
+
+> A pure Lua Yaml library
+
+git: `https://github.com/peposso/lua-tinyyaml.git`
+
+https: `git@github.com:peposso/lua-tinyyaml.git`
+
 ### Lyaml
 
 > LibYAML "C" bindings for Lua
